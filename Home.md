@@ -13,4 +13,4 @@ Screenshots
 Telegram Group
 --------------
 
-[Telegram Group](https://telegram.me/joinchat/CGzsxQgjl8CyAZNrTG0qZg)
+[Telegram Group](https://telegram.me/joinchat/CGzsxT-qsLetoZy74X0O_g)
