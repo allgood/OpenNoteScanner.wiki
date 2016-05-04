@@ -13,4 +13,4 @@ Screenshots
 Telegram Group
 --------------
 
-[Telegram Group](https://telegram.me/joinchat/CGzsxT-qsLetoZy74X0O_g)
+[Telegram Group](https://telegram.me/OpenNoteScanner)
